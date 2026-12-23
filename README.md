@@ -31,7 +31,7 @@ Division Rouge est un jeu de manager de football en rouge, noir et or. Il se jou
 - Tu peux construire un **nouveau stade**, améliorer tes installations, grimper au **classement mondial** et faire monter le **coefficient UEFA** de ton pays.
 - Tu peux aussi prendre une **sélection nationale** et viser la Coupe du monde.
 
-Le jeu sauvegarde automatiquement, il marche même hors ligne une fois chargé, et sa **musique est originale**.
+Le jeu sauvegarde automatiquement ta partie, et sa **musique est originale**.
 
 ---
 
