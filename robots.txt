@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tmislem900-svg.github.io/Division-Rouge-Manager/sitemap.xml
